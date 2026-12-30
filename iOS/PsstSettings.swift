@@ -6,10 +6,10 @@ enum PsstSettings {
     static let stopOnPickupKey = "stopOnPickup"
 
     static let defaultPitch = 10_000.0
-    static let defaultLoudness = 0.2
+    static let defaultLoudness = 0.4
 
     static let pitchRange = 4_000.0...16_000.0
-    static let loudnessRange = 0.05...0.5
+    static let loudnessRange = 0.1...1.0
 
     static func register() {
         UserDefaults.standard.register(defaults: [

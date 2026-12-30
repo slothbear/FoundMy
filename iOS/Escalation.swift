@@ -27,8 +27,8 @@ enum Escalation {
 
     static let stages = [
         EscalationStage(name: "Quiet", startsAt: 0, period: 2.0, loudnessMultiplier: 1, addsLowTone: false),
-        EscalationStage(name: "Louder", startsAt: 20, period: 1.2, loudnessMultiplier: 2.5, addsLowTone: false),
-        EscalationStage(name: "Loudest", startsAt: 40, period: 0.8, loudnessMultiplier: 20, addsLowTone: true),
+        EscalationStage(name: "Louder", startsAt: 20, period: 1.2, loudnessMultiplier: 1.75, addsLowTone: false),
+        EscalationStage(name: "Loudest", startsAt: 40, period: 0.8, loudnessMultiplier: 10, addsLowTone: true),
     ]
 
     static func stageIndex(at elapsed: TimeInterval) -> Int {
